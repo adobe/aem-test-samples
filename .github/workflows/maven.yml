@@ -9,7 +9,7 @@ jobs:
     strategy:
       matrix:
         os: [ ubuntu-latest ]
-        java: [21]
+        java: [21, 25]
     runs-on: ${{ matrix.os }}
     steps:
       # Check out Git repository
